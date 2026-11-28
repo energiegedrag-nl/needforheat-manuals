@@ -10,33 +10,29 @@ De NeedForHeat-app en het meetsysteem zijn oorspronkelijk ontwikkeld door het [l
 
 ## Colofon
 
-Product owners:
+Product owner:
 
-- Nick van Ravenzwaaij - [@n-vr](https://github.com/n-vr)
-- Henri ter Hofte - [@henriterhofte](https://github.com/henriterhofte) - Twitter [@HeNRGi](https://twitter.com/HeNRGi)
-
-Deze versie van de NeedForHeat app is mede tot stand gekomen dankzij het werk van:
-
-* Jort Driegen · [@jortdr](https://github.com/jortdr)
-* Nick Koster · [@NormalNickYT](https://github.com/NormalNickYT)
-* Robin Leuninge · [@RobinLeuninge](https://github.com/orgs/energietransitie/people/RobinLeuninge)
-* Thomas van Meer · [@CodingMoonMan](https://github.com/orgs/energietransitie/people/CodingMoonMan)
-* Tristan Jansen · [@Tristan611](https://github.com/Tristan611)
+- Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Twitter [@HeNRGi](https://twitter.com/HeNRGi)
 
 Dank gaat ook uit naar de ontwikkelaars van NeedForHeat en WarmteWachter, de voorloper van deze app:
 
 * Amicia Smit · [@AmiciaSmit](https://github.com/AmiciaSmit)
-* Brian Hoen - [@lordpalf123](https://github.com/lordpalf123)
-* Jesse Brand - [@jessuhh](https://github.com/Jessuhh)
-* Joël Kuijper - [@joehoel](https://github.com/Joehoel)
+* Brian Hoen · [@lordpalf123](https://github.com/lordpalf123)
+* Jesse Brand · [@jessuhh](https://github.com/Jessuhh)
+* Joël Kuijper · [@joehoel](https://github.com/Joehoel)
+* Jort Driegen · [@jortdr](https://github.com/jortdr)
 * Marco Prins · [@mk-prins](https://github.com/mk-prins)
-* Matthias Verweij - [@MatthiasVerweij](https://github.com/MatthiasVerweij)
-* Mattijs Noordhof - [@Matthijsn](https://github.com/Matthijsn)
-* Rick Klaasboer - [@rickklaasboer](https://github.com/rickklaasboer)
-* Rowan van der Zande - [@RowanvdZ](https://github.com/RowanvdZ)
-* Ward Pieters - [@wardpieters](https://github.com/wardpieters)
+* Matthias Verweij · [@MatthiasVerweij](https://github.com/MatthiasVerweij)
+* Mattijs Noordhof · [@Matthijsn](https://github.com/Matthijsn)
+* Nick Koster · [@NormalNickYT](https://github.com/NormalNickYT)
+* Nick van Ravenzwaaij · [@n-vr](https://github.com/n-vr)
+* Rick Klaasboer · [@rickklaasboer](https://github.com/rickklaasboer)
+* Robin Leuninge · [@RobinLeuninge](https://github.com/orgs/energietransitie/people/RobinLeuninge)
+* Rowan van der Zande · [@RowanvdZ](https://github.com/RowanvdZ)
+* Thomas van Meer · [@CodingMoonMan](https://github.com/orgs/energietransitie/people/CodingMoonMan)
+* Tristan Jansen · [@Tristan611](https://github.com/Tristan611)
+* Ward Pieters · [@wardpieters](https://github.com/wardpieters)
 * Wietske Veneberg · [@WVeneberg](https://github.com/WVeneberg)
-
 
 Andere onderdelen van de firmware, hardware en backend van het meetsysteem zijn mede tot stand gekomen dankzij het werk van:
 
@@ -60,6 +56,10 @@ Andere onderdelen van de firmware, hardware en backend van het meetsysteem zijn 
 *   Tristan Jongedijk · [@tristanjongedijk](https://github.com/tristanjongedijk)
 *   Werner Heetebrij · [@Werner-Heetebrij](https://github.com/Werner-Heetebrij)
 *   Wouter Vogelzang · [@WoJoVo](https://github.com/WoJoVo)
+
+### AI-ondersteuning
+
+Sinds november 2026 is een deel van het onderhoud van deze versie gedaan met [Claude Code](https://claude.com/claude-code) (Anthropic), onder regie en review van Henri ter Hofte. Henri blijft verantwoordelijk voor alle inhoud.
 
 ## Licenties, condities en disclaimers
 
