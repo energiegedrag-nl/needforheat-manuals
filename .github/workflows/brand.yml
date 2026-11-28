@@ -10,3 +10,5 @@ jobs:
           python-version: "3.12"
       - name: Templates match brand.json and tools/style.css
         run: python tools/apply_brand.py --check
+      - name: Name lists in alphabetical order
+        run: python tools/sort_names.py --check

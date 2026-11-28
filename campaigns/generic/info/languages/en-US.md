@@ -8,8 +8,8 @@ The NeedForHeat app and measurement system were originally developed by the [Ene
 
 Product owners:
 
-- Nick van Ravenzwaaij - [@n-vr](https://github.com/n-vr)
 - Henri ter Hofte - [@henriterhofte](https://github.com/henriterhofte) - Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+- Nick van Ravenzwaaij - [@n-vr](https://github.com/n-vr)
 
 This version of the NeedForHeat app was created with the help of:
 

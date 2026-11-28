@@ -40,6 +40,10 @@ python tools/apply_brand.py
 
 which writes both into every `template.html`, between `<!-- brand:start -->` and `<!-- brand:end -->`. Do not edit that block by hand: the *Brand* check on pull requests fails when a template is out of date. Inside the app, manuals are drawn in the app's own colours; the template matters when a page opens in the browser (FAQ, info, privacy). Every page opens with its title (the first `# heading` of the markdown) as a banner in the brand colours, with the brand name (`name` in `brand.json`) above it; the templates show no separate title, so it is never shown twice. There, light or dark follows the phone, unless the address ends in `?theme=light` or `?theme=dark`: the app adds its own setting that way, and the page keeps it for the pages its links open.
 
+## Lists of names
+
+The credits on the info pages (and in this README) list people alphabetically by first name; accents do not count. Add a name anywhere in the list and run `python tools/sort_names.py`; the *Brand* check on pull requests fails when a list is out of order.
+
 ## Device names: display name and short name
 
 Every device type in `devices/<type>/` has two names per language:

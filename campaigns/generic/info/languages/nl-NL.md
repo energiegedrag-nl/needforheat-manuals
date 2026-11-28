@@ -8,8 +8,8 @@ De NeedForHeat app en het bijbehorende meetsysteem zijn oorspronkelijk ontwikkel
 
 Product owners:
 
-- Nick van Ravenzwaaij - [@n-vr](https://github.com/n-vr)
 - Henri ter Hofte - [@henriterhofte](https://github.com/henriterhofte) - Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+- Nick van Ravenzwaaij - [@n-vr](https://github.com/n-vr)
 
 Deze versie van de NeedForHeat app is mede tot stand gekomen dankzij het werk van:
 
@@ -43,8 +43,8 @@ Andere onderdelen van de firmware, hardware en backend van het meetsysteem zijn 
 *   Fredrik-Otto Lautenbag · [@Fredrik1997](https://github.com/Fredrik1997)
 *   Gerwin Buma · [@GerwinBuma](https://github.com/GerwinBuma)
 *   Jeroen Matser · [@Spudra](https://github.com/Spudra)
-*   Joery Grolleman · [@joerygrolleman](https://github.com/joerygrolleman)
 *   Joël van de Weg · [@JoelvdWeg](https://github.com/JoelvdWeg)
+*   Joery Grolleman · [@joerygrolleman](https://github.com/joerygrolleman)
 *   Kevin Janssen · [@KevinJan18](https://github.com/KevinJan18)
 *   Laurens de Boer · [@Laurenz02](https://github.com/Laurenz02)
 *   Maarten Vermeulen · [@m44rtn](https://github.com/m44rtn)
