@@ -1,0 +1,212 @@
+/* The look of every manual, FAQ, info and privacy page. Colours are variables from brand.json;
+   tools/apply_brand.py puts the variables and this file into each template.html. Edit here, then run it. */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+html {
+    color-scheme: light dark;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    font-family: var(--font), system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    background: var(--background);
+    color: var(--text);
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 1.25rem 2.5rem;
+    width: min(100%, 760px);
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+p,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+h1 {
+    font-size: 28px;
+    line-height: 1.2;
+    font-weight: 900;
+    margin: 1.5rem 0 .5rem;
+}
+
+h2 {
+    font-size: 21px;
+    line-height: 1.25;
+    font-weight: 700;
+    margin: 1.75rem 0 .5rem;
+}
+
+h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 1.25rem 0 .4rem;
+}
+
+h4,
+h5,
+h6 {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 1rem 0 .3rem;
+}
+
+p {
+    margin: .4rem 0 1rem;
+}
+
+ul,
+ol {
+    margin: .4rem 0 1rem;
+    padding-left: 1.4rem;
+}
+
+li {
+    margin: .3rem 0;
+}
+
+li::marker {
+    color: var(--tint);
+    font-weight: 700;
+}
+
+a {
+    color: var(--tint);
+    text-underline-offset: 2px;
+}
+
+strong {
+    font-weight: 700;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 1.5rem 0;
+}
+
+blockquote {
+    margin: 1rem 0;
+    padding: .75rem 1rem;
+    border-left: 4px solid var(--primary);
+    border-radius: 0 12px 12px 0;
+    background: var(--primarySoft);
+}
+
+code {
+    font-family: ui-monospace, "Roboto Mono", monospace;
+    font-size: .9em;
+    padding: .1em .35em;
+    border-radius: 6px;
+    background: var(--surfaceAlt);
+}
+
+pre {
+    margin: 1rem 0;
+    padding: .75rem 1rem;
+    overflow-x: auto;
+    border-radius: 12px;
+    background: var(--surfaceAlt);
+}
+
+pre code {
+    padding: 0;
+    background: none;
+}
+
+table {
+    width: 100%;
+    margin: 1rem 0;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+th,
+td {
+    padding: .5rem .6rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    font-weight: 700;
+    color: var(--textMuted);
+}
+
+details {
+    margin: .6rem 0;
+    padding: .75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* Campaign pages: a banner in the brand gradient, as the app's welcome screen. */
+.banner {
+    color: #FFFFFF;
+    background-color: var(--brand-backdrop);
+    background:
+        radial-gradient(circle at 88% 8%, color-mix(in srgb, var(--brand-accent) 55%, transparent), transparent 55%),
+        linear-gradient(135deg, var(--brand-backdrop), var(--brand-deep) 55%, var(--brand-primary));
+}
+
+.banner .container {
+    padding-top: 3.5rem;
+    padding-bottom: 2.5rem;
+}
+
+.banner-name {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    opacity: .8;
+}
+
+.banner h1 {
+    margin: .4rem 0 0;
+    font-size: 34px;
+    color: #FFFFFF;
+}
