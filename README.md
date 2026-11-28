@@ -38,7 +38,7 @@ All pages (manuals, FAQ, info and privacy) share one look, in light and dark mod
 python tools/apply_brand.py
 ```
 
-which writes both into every `template.html`, between `<!-- brand:start -->` and `<!-- brand:end -->`. Do not edit that block by hand: the *Brand* check on pull requests fails when a template is out of date. Inside the app, manuals are drawn in the app's own colours; the template matters when a page opens in the browser (FAQ, info, privacy).
+which writes both into every `template.html`, between `<!-- brand:start -->` and `<!-- brand:end -->`. Do not edit that block by hand: the *Brand* check on pull requests fails when a template is out of date. Inside the app, manuals are drawn in the app's own colours; the template matters when a page opens in the browser (FAQ, info, privacy). There, light or dark follows the phone, unless the address ends in `?theme=light` or `?theme=dark`: the app adds its own setting that way, and the page keeps it for the pages its links open.
 
 ## Device names: display name and short name
 
