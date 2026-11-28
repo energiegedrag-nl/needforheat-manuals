@@ -53,6 +53,7 @@ def block() -> str:
         "    <style>\n"
         "    :root {\n"
         f'        --font: "{BRAND["font"]}";\n'
+        f"        --brand-name: {json.dumps(BRAND['name'])};\n"
         f"{fixed}\n"
         f"{variables(BRAND['light'], '        ')}\n"
         "    }\n\n"

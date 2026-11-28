@@ -12,6 +12,7 @@
     <style>
     :root {
         --font: "Roboto";
+        --brand-name: "Energiegedrag";
         --brand-backdrop: #071330;
         --brand-deep: #0E2F9E;
         --brand-primary: #1D4FE0;
@@ -244,8 +245,19 @@
         font-weight: 500;
     }
 
-    /* Campaign pages: a banner in the brand gradient, as the app's welcome screen. */
-    .banner {
+    /* Every page opens with its title, the first "# heading" of its markdown, as a banner in the brand gradient (as the
+       app's welcome screen) with the brand name above it. The templates show no title of their own, so it never appears
+       twice. In the app, which draws the page without this style sheet, the heading is simply the title. */
+    body {
+        overflow-x: hidden;
+        overflow-x: clip;
+    }
+
+    main.container > h1:first-child {
+        /* Full width: out of the centred container to the edges of the window, text still aligned with the page. */
+        margin: 0 calc(50% - 50vw) 1.5rem;
+        padding: 3.25rem calc(50vw - 50%) 2.25rem;
+        font-size: 30px;
         color: #FFFFFF;
         background-color: var(--brand-backdrop);
         background:
@@ -253,35 +265,21 @@
             linear-gradient(135deg, var(--brand-backdrop), var(--brand-deep) 55%, var(--brand-primary));
     }
 
-    .banner .container {
-        padding-top: 3.5rem;
-        padding-bottom: 2.5rem;
-    }
-
-    .banner-name {
-        font-size: 14px;
+    main.container > h1:first-child::before {
+        content: var(--brand-name);
+        display: block;
+        margin-bottom: .5rem;
+        font-size: 13px;
         font-weight: 500;
-        letter-spacing: .04em;
+        letter-spacing: .06em;
         text-transform: uppercase;
         opacity: .8;
-    }
-
-    .banner h1 {
-        margin: .4rem 0 0;
-        font-size: 34px;
-        color: #FFFFFF;
     }
     </style>
     <!-- brand:end -->
 </head>
 
 <body>
-    <header class="banner">
-        <div class="container">
-            <div class="banner-name">{{.Title}}</div>
-        </div>
-    </header>
-
     <main class="container">
         {{.Body}}
     </main>
