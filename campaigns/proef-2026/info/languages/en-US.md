@@ -10,31 +10,28 @@ The NeedForHeat app and measurement system were originally developed by the [Res
 
 ## Colophon
 
-Product owners:
+Product owner:
 
-- Nick van Ravenzwaaij - [@n-vr](https://github.com/n-vr)
-- Henri ter Hofte - [@henriterhofte](https://github.com/henriterhofte) - Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+- Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Twitter [@HeNRGi](https://twitter.com/HeNRGi)
 
-This version of the NeedForHeat app was created with the help of:
-
-* Jort Driegen · [@jortdr](https://github.com/jortdr)
-* Nick Koster · [@NormalNickYT](https://github.com/NormalNickYT)
-* Robin Leuninge · [@RobinLeuninge](https://github.com/orgs/energietransitie/people/RobinLeuninge)
-* Thomas van Meer · [@CodingMoonMan](https://github.com/orgs/energietransitie/people/CodingMoonMan)
-* Tristan Jansen · [@Tristan611](https://github.com/Tristan611)
-
-Thanks also go to the developers of previous versions of NeedForHeat and WarmteWachter, the predecessor of this app:
+Thanks also go to the developers of NeedForHeat and WarmteWachter, the predecessor of this app:
 
 * Amicia Smit · [@AmiciaSmit](https://github.com/AmiciaSmit)
-* Brian Hoen - [@lordpalf123](https://github.com/lordpalf123)
-* Jesse Brand - [@jessuhh](https://github.com/Jessuhh)
-* Joël Kuijper - [@joehoel](https://github.com/Joehoel)
+* Brian Hoen · [@lordpalf123](https://github.com/lordpalf123)
+* Jesse Brand · [@jessuhh](https://github.com/Jessuhh)
+* Joël Kuijper · [@joehoel](https://github.com/Joehoel)
+* Jort Driegen · [@jortdr](https://github.com/jortdr)
 * Marco Prins · [@mk-prins](https://github.com/mk-prins)
-* Matthias Verweij - [@MatthiasVerweij](https://github.com/MatthiasVerweij)
-* Mattijs Noordhof - [@Matthijsn](https://github.com/Matthijsn)
-* Rick Klaasboer - [@rickklaasboer](https://github.com/rickklaasboer)
-* Rowan van der Zande - [@RowanvdZ](https://github.com/RowanvdZ)
-* Ward Pieters - [@wardpieters](https://github.com/wardpieters)
+* Matthias Verweij · [@MatthiasVerweij](https://github.com/MatthiasVerweij)
+* Mattijs Noordhof · [@Matthijsn](https://github.com/Matthijsn)
+* Nick Koster · [@NormalNickYT](https://github.com/NormalNickYT)
+* Nick van Ravenzwaaij · [@n-vr](https://github.com/n-vr)
+* Rick Klaasboer · [@rickklaasboer](https://github.com/rickklaasboer)
+* Robin Leuninge · [@RobinLeuninge](https://github.com/orgs/energietransitie/people/RobinLeuninge)
+* Rowan van der Zande · [@RowanvdZ](https://github.com/RowanvdZ)
+* Thomas van Meer · [@CodingMoonMan](https://github.com/orgs/energietransitie/people/CodingMoonMan)
+* Tristan Jansen · [@Tristan611](https://github.com/Tristan611)
+* Ward Pieters · [@wardpieters](https://github.com/wardpieters)
 * Wietske Veneberg · [@WVeneberg](https://github.com/WVeneberg)
 
 Other components of the firmware, hardware, and backend of the measurement system are also the result of the work of:
@@ -60,12 +57,9 @@ Other components of the firmware, hardware, and backend of the measurement syste
 *   Werner Heetebrij · [@Werner-Heetebrij](https://github.com/Werner-Heetebrij)
 *   Wouter Vogelzang · [@WoJoVo](https://github.com/WoJoVo)
 
-## Licenses, Terms, and Disclaimers
+### AI assistance
 
-The [source code of the NeedForHeat app](https://github.com/energiegedrag-nl/needforheat-gearup-app) is available under an [Apache 2.0 license](https://github.com/energiegedrag-nl/needforheat-gearup-app/blob/main/LICENSE).
-
-The software of supporting systems, firmware, and hardware designs of measurement devices and more are also available under an open source or open hardware license [via the GitHub repositories of the Energy Transition Research Group](https://github.com/energietransitie).
-egit
+Since November 2026, parts of the maintenance of this version have been done with [Claude Code](https://claude.com/claude-code) (Anthropic), under Henri ter Hofte's direction and review. Henri remains responsible for all content.
 
 ## Licenses, conditions and disclaimers
 
