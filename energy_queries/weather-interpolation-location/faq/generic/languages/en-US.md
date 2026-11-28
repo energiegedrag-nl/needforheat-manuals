@@ -1,4 +1,4 @@
-# Home location (weather zone) - FAQ
+# Weather zone (from location) - FAQ
 
 Frequently asked questions.
 
