@@ -1,4 +1,4 @@
-# Woonadres (warmtesignatuur) - FAQ
+# Warmtesignatuur (o.b.v. adres) - FAQ
 
 Veelgestelde vragen.
 

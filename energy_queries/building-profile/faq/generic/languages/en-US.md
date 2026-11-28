@@ -1,4 +1,4 @@
-# Home address (heat signature) - FAQ
+# Heat signature (from address) - FAQ
 
 Frequently asked questions.
 
