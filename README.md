@@ -23,6 +23,23 @@ The pages under [`campaigns/generic`](campaigns/generic) are an **organisation- 
 
 The privacy statements are a starting point, not legal advice: have them reviewed by your own data protection officer (and, for research, an ethics committee) before publishing.
 
+## Your own brand: colours and look
+
+All pages (manuals, FAQ, info and privacy) share one look, in light and dark mode, defined in two files:
+
+| File | What | Edit when |
+|---|---|---|
+| [`brand.json`](brand.json) | name, font and colours (`brand`, `light`, `dark`) | you deploy under your own brand |
+| [`tools/style.css`](tools/style.css) | layout and typography, using the colours as CSS variables | you want a different look |
+
+`brand.json` has the same format as `apps/expo/brand.json` in [needforheat-gearup-app](https://github.com/energiegedrag-nl/needforheat-gearup-app) (see its `BRANDING.md`): copy the app's file here, so app and pages match. Then run
+
+```
+python tools/apply_brand.py
+```
+
+which writes both into every `template.html`, between `<!-- brand:start -->` and `<!-- brand:end -->`. Do not edit that block by hand: the *Brand* check on pull requests fails when a template is out of date. Inside the app, manuals are drawn in the app's own colours; the template matters when a page opens in the browser (FAQ, info, privacy).
+
 ## Device names: display name and short name
 
 Every device type in `devices/<type>/` has two names per language:
