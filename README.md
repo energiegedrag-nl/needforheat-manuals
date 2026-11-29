@@ -55,7 +55,7 @@ Every device type in `devices/<type>/` has two names per language:
 
 Use the short name only as a label, never in sentences: "Plaats de woonkamermodule…", not "Plaats de woonkamer…". Avoid short names that are also the name of the thing being measured (the smart meter, the boiler): the smart meter module is the `P1-lezer`, not the `slimme meter`.
 
-## What changed compared to the original
+## Not in this repository
 
 - The REDUCEDHEATCARB 2023 campaign of Windesheim University of Applied Sciences, including its ethics approval, is not part of this repository. It remains available in the [original repository](https://github.com/energiegedrag-nl/needforheat-manuals). Questions about that campaign, or any other earlier Windesheim measurement campaign, should go to Windesheim.
 - All `@windesheim.nl` contact addresses were removed; campaign pages use `{{CONTACT_EMAIL}}` instead. (Own `@energiegedrag.nl` addresses will follow once mail is set up.)
