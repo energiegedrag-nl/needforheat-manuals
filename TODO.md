@@ -1,12 +1,12 @@
 # TODO – needforheat-manuals
 
-Open work for this repository, distilled from the earlier NeedForHeat backlog at Windesheim, including the discussions on it (paraphrased and regrouped), and from the 2026 maintenance review.
+Open work for this repository. Done items are removed; what this repository provides is in the [README](README.md).
 
 Items that touch several repositories are written out in full in one *lead* repository; the others list them with a link (→). Keep the details up to date in the lead repository only.
 
 ## Soon: robustness and correctness
 
-- [ ] <a id="shortnames"></a>**Use the short names everywhere a label is needed.** `short_names.json` per device type (18-11-2026) is the source. Still to do: (1) the manual server copies and serves it like `display_names.json` (e.g. `GET /devices/<type>/short_names.json`); (2) the Cockpit shows short names in the inventory, flash station and campaign status; (3) the app uses them for tiles and lists, the display name in sentences; (4) the device firmware sets the same short name with `GenericESP32Firmware::SetShortName` (living room module: `Woonkamer`; P1 reader: `P1-lezer`), ideally generated from this file at build time so the two cannot drift. Also affects: needforheat-manual-server, energiegedrag-cockpit, needforheat-gearup-app, needforheat-living-room-module-firmware, needforheat-p1-reader-firmware.
+- [ ] <a id="shortnames"></a>**Use the short names everywhere a label is needed.** `short_names.json` per device type is the source; the living room module firmware already sets its short name. Still to do: (1) the manual server copies and serves it like `display_names.json` (e.g. `GET /devices/<type>/short_names.json`); (2) the Cockpit shows short names in the inventory, flash station and campaign status; (3) the app uses them for tiles and lists, the display name in sentences; (4) the P1 reader firmware sets `P1-lezer` with `GenericESP32Firmware::SetShortName`, and both firmwares take the short name generated from this file at build time so the two cannot drift. Also affects: needforheat-manual-server, energiegedrag-cockpit, needforheat-gearup-app, needforheat-living-room-module-firmware, needforheat-p1-reader-firmware.
 - [ ] → Robust manual server — see [needforheat-manual-server](https://github.com/energiegedrag-nl/needforheat-manual-server/blob/main/TODO.md#msrobust)
 
 ## Later: features and ideas
