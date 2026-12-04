@@ -4,8 +4,8 @@
 
 All participants will receive two measurement devices. Open the NeedForHeat app, scan the QR code on the measurement device from the app, and you will automatically see the information below and the app will also help you connect it to your Wi-Fi network at home:
 
-- [Smart Meter Module: Installation](../../../../devices/twomes-p1-reader-firmware/installation/)
-- [Living Room Module: Installation](../../../../devices/twomes-co2-occupancy-scd41-m5coreink-firmware/installation/)
+- [Smart Meter Module: Installation](../../../../devices/nfh-p1-reader-firmware/installation/)
+- [Living Room Module: Installation](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/installation/)
 
 In addition, you are asked to connect one online data source:
 
@@ -19,8 +19,8 @@ You can also find this information in the frequently asked questions for the mon
 
 ### 3. Where can I find answers to Frequently Asked Questions about data sources?
 
-- [Smart Meter Module: Frequently Asked Questions](../../../../devices/twomes-p1-reader-firmware/faq/)
-- [Living Room Module: Frequently Asked Questions](../../../../devices/twomes-co2-occupancy-scd41-m5coreink-firmware/faq/)
+- [Smart Meter Module: Frequently Asked Questions](../../../../devices/nfh-p1-reader-firmware/faq/)
+- [Living Room Module: Frequently Asked Questions](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/faq/)
 - [Enelogic: Frequently Asked Questions](../../../../devices/enelogic/faq/)
  
 ### 4. Other Questions
