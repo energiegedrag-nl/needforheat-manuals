@@ -4,8 +4,8 @@
 
 The devices you received from Henri, usually the living room module and sometimes also the smart meter module. Scan the QR code on the device in the NeedForHeat app; the app helps you connect it to your Wi-Fi.
 
-- [Living room module: installation](../../../../devices/twomes-co2-occupancy-scd41-m5coreink-firmware/installation/)
-- [Smart meter module: installation](../../../../devices/twomes-p1-reader-firmware/installation/)
+- [Living room module: installation](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/installation/)
+- [Smart meter module: installation](../../../../devices/nfh-p1-reader-firmware/installation/)
 
 ### 2. How do I pair a device again?
 
@@ -13,8 +13,8 @@ For example after a new router or when pairing did not work the first time. This
 
 ### 3. Frequently asked questions per device
 
-- [Living room module](../../../../devices/twomes-co2-occupancy-scd41-m5coreink-firmware/faq/)
-- [Smart meter module](../../../../devices/twomes-p1-reader-firmware/faq/)
+- [Living room module](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/faq/)
+- [Smart meter module](../../../../devices/nfh-p1-reader-firmware/faq/)
 
 ### 4. Other questions
 

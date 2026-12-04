@@ -4,8 +4,8 @@
 
 Alle proefpersonen ontvangen twee meetapparaatjes. Open de NeedForHeat-app, scan vanuit de app de QR-code op het meetapparaatje dan krijgt u vanzelf onderstaande informatie te zien en helpt de app u ook met het koppelen van de apparaatjes aan uw wifinetwerk thuis:
 
-- [Slimmemetermodule: installatie](../../../../devices/twomes-p1-reader-firmware/installation/)
-- [Woonkamermodule: installatie](../../../../devices/twomes-co2-occupancy-scd41-m5coreink-firmware/installation/)
+- [Slimmemetermodule: installatie](../../../../devices/nfh-p1-reader-firmware/installation/)
+- [Woonkamermodule: installatie](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/installation/)
 
 Ook wordt u gevraagd om één online databron te koppelen:
 
@@ -19,8 +19,8 @@ Je kunt deze informatie ook vinden in de veelgestelde vragen voor het meetappara
 
 ### 3. Waar kan ik antwoorden vinden op veelgestelde vragen over databronnen?
 
-- [Slimmemetermodule: veelgestelde vragen](../../../../devices/twomes-p1-reader-firmware/faq/)
-- [Woonkamermodule: veelgestelde vragen](../../../../devices/twomes-co2-occupancy-scd41-m5coreink-firmware/faq/)
+- [Slimmemetermodule: veelgestelde vragen](../../../../devices/nfh-p1-reader-firmware/faq/)
+- [Woonkamermodule: veelgestelde vragen](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/faq/)
 - [Enelogic: veelgestelde Vragen](../../../../devices/enelogic/faq/)
  
 ### 4. Overige Vragen
