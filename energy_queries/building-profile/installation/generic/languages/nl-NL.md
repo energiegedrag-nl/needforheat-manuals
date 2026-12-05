@@ -1,4 +1,4 @@
-# Warmtesignatuur (o.b.v. adres)
+# Adres → warmtesignatuur
 
 U geeft uw adres op. De app haalt daarmee gegevens over uw woning uit openbare registers ([BAG](https://www.kadaster.nl/zakelijk/registraties/basisregistraties/bag), [3D-BAG](https://3dbag.nl/) en het energielabel) en schat de warmtesignatuur: hoeveel warmte uw huis doorlaat, vasthoudt en van zon en wind krijgt. In het onderzoek vergelijken we die schatting met de metingen.
 
