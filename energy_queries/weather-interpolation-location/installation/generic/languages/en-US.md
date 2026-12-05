@@ -1,4 +1,4 @@
-# Weather zone (from location)
+# Location → weather zone
 
 You point out your home on the map. From that, the app picks your weather zone: one of about 150 hexagons of roughly 250 km² that we use to calculate the weather at your home.
 

@@ -1,4 +1,4 @@
-# Weerzone (o.b.v. locatie)
+# Locatie → weerzone
 
 U wijst uw huis aan op de kaart. De app bepaalt daaruit uw weerzone: een van de ruim 150 zeshoeken van zo'n 250 km² waarmee we het weer bij uw woning berekenen.
 

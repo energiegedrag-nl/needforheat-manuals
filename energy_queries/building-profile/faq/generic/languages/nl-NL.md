@@ -1,4 +1,4 @@
-# Warmtesignatuur (o.b.v. adres) - FAQ
+# Adres → warmtesignatuur - FAQ
 
 Veelgestelde vragen.
 

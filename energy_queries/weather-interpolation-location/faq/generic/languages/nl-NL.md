@@ -1,4 +1,4 @@
-# Weerzone (o.b.v. locatie) - FAQ
+# Locatie → weerzone - FAQ
 
 Veelgestelde vragen.
 
