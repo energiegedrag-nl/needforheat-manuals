@@ -12,7 +12,7 @@ The NeedForHeat app and measurement system were originally developed by the [Res
 
 Product owner:
 
-- Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+- Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Bluesky [@henrgi.terhofte.net](https://bsky.app/profile/henrgi.terhofte.net)
 
 Thanks also go to the developers of NeedForHeat and WarmteWachter, the predecessor of this app:
 
