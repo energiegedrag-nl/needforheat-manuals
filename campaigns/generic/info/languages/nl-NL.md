@@ -8,7 +8,7 @@ De NeedForHeat app en het bijbehorende meetsysteem zijn oorspronkelijk ontwikkel
 
 Product owners:
 
-- Henri ter Hofte - [@henriterhofte](https://github.com/henriterhofte) - Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+- Henri ter Hofte - [@henriterhofte](https://github.com/henriterhofte) - Bluesky [@henrgi.terhofte.net](https://bsky.app/profile/henrgi.terhofte.net)
 - Nick van Ravenzwaaij - [@n-vr](https://github.com/n-vr)
 
 Deze versie van de NeedForHeat app is mede tot stand gekomen dankzij het werk van:
