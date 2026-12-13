@@ -1,6 +1,0 @@
-{
-  "properties": [
-    { "match": "battery_voltage__V", "level": "main", "names": { "nl-NL": "Batterijspanning (test)", "en-US": "Battery voltage (test)" } },
-    { "match": "co2__ppm", "level": "main", "names": { "nl-NL": "CO₂ (test)", "en-US": "CO₂ (test)" } }
-  ]
-}
