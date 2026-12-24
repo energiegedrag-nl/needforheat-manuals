@@ -41,7 +41,7 @@ After activation, the following data can be linked to your pseudonym:
 
 1. **Measurement devices** you install in your home and connect through the app. For each device, the app shows what it measures. Examples:
    - *Smart meter module*: gas and electricity meter readings (every 5 to 60 minutes, depending on your smart meter);
-   - *Living room module*: CO₂ concentration, temperature and relative humidity (every 10 minutes), and optionally the number of registered smartphones at home (via Bluetooth), to estimate ventilation;
+   - *Climate module*: CO₂ concentration, temperature and relative humidity (every 10 minutes), and optionally the number of registered smartphones at home (via Bluetooth), to estimate ventilation;
    - *Boiler module*: temperatures and settings of your boiler and thermostat.
 2. **Online data sources** you authorise in the app, for example the smart meter service of an independent service provider. We explicitly do *not* receive your user name and password for that service.
 3. **Answers to questions in the app**, such as a rounded location for weather data and, if you fill them in, characteristics of your home.
