@@ -50,10 +50,10 @@ Every device type in `devices/<type>/` has two names per language:
 
 | File | Example (nl-NL / en-US) | Used for |
 |---|---|---|
-| `display_names.json` | `woonkamermodule` / `living room module` | running text: manuals, privacy statement, the app |
-| `short_names.json` | `Woonkamer` / `Living room` | labels with little room: the device screen (next to the firmware version), lists in the Cockpit and the app; at most about 9 characters |
+| `display_names.json` | `klimaatmodule` / `climate module` | running text: manuals, privacy statement, the app |
+| `short_names.json` | `Klimaat` / `Climate` | labels with little room: the device screen (next to the firmware version), lists in the Cockpit and the app; at most about 9 characters |
 
-Use the short name only as a label, never in sentences: "Plaats de woonkamermodule…", not "Plaats de woonkamer…". Avoid short names that are also the name of the thing being measured (the smart meter, the boiler): the smart meter module is the `P1-lezer`, not the `slimme meter`.
+Use the short name only as a label, never in sentences: "Plaats de klimaatmodule…", not "Plaats de klimaat…". Avoid short names that are also the name of the thing being measured (the smart meter, the boiler): the smart meter module is the `P1-lezer`, not the `slimme meter`.
 
 ## Not in this repository
 

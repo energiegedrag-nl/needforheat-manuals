@@ -1,6 +1,6 @@
 # Slimme meter via Enelogic - FAQ
 
-Veelgevraagde informatie over de woonkamermodule.
+Veelgevraagde informatie over de klimaatmodule.
 
 # 1. Welke gegevens verzamelt de onderzoeksserver van deze online databron?
 

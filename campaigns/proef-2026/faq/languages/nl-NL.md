@@ -2,9 +2,9 @@
 
 ### 1. Welke meetapparaten installeer ik?
 
-De apparaten die u van Henri heeft gekregen, meestal de woonkamermodule en soms ook de slimmemetermodule. Scan in de NeedForHeat-app de QR-code op het apparaat; de app helpt u met het koppelen aan uw wifi.
+De apparaten die u van Henri heeft gekregen, meestal de klimaatmodule en soms ook de slimmemetermodule. Scan in de NeedForHeat-app de QR-code op het apparaat; de app helpt u met het koppelen aan uw wifi.
 
-- [Woonkamermodule: installatie](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/installation/)
+- [Klimaatmodule: installatie](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/installation/)
 - [Slimmemetermodule: installatie](../../../../devices/nfh-p1-reader-firmware/installation/)
 
 ### 2. Hoe koppel ik een apparaat opnieuw?
@@ -13,7 +13,7 @@ Bijvoorbeeld na een nieuwe router of als het koppelen de eerste keer niet lukte.
 
 ### 3. Veelgestelde vragen per apparaat
 
-- [Woonkamermodule](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/faq/)
+- [Klimaatmodule](../../../../devices/nfh-co2-occupancy-scd41-m5coreink-firmware/faq/)
 - [Slimmemetermodule](../../../../devices/nfh-p1-reader-firmware/faq/)
 
 ### 4. Andere vragen

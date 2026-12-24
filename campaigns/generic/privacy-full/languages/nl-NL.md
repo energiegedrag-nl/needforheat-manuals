@@ -41,7 +41,7 @@ Na activering kunnen de volgende gegevens aan uw pseudoniem worden gekoppeld:
 
 1. **Meetapparaten** die u in uw woning installeert en via de app koppelt. Per apparaat toont de app welke gegevens het meet. Voorbeelden:
    - *Slimmemetermodule*: meterstanden van gas en elektriciteit (elke 5 tot 60 minuten, afhankelijk van uw slimme meter);
-   - *Woonkamermodule*: CO₂-concentratie, temperatuur en relatieve luchtvochtigheid (elke 10 minuten), en optioneel het aantal aangemelde smartphones dat thuis is (via Bluetooth), om ventilatie te kunnen schatten;
+   - *Klimaatmodule*: CO₂-concentratie, temperatuur en relatieve luchtvochtigheid (elke 10 minuten), en optioneel het aantal aangemelde smartphones dat thuis is (via Bluetooth), om ventilatie te kunnen schatten;
    - *Ketelmodule*: temperaturen en instellingen van uw cv-ketel en thermostaat.
 2. **Online databronnen** waarvoor u in de app toestemming geeft, bijvoorbeeld de slimmemeterdienst van een Overige Diensten Aanbieder (ODA). Uw gebruikersnaam en wachtwoord van die dienst ontvangen wij nadrukkelijk níet.
 3. **Antwoorden op vragen in de app**, zoals een afgeronde locatie voor weergegevens en, als u dat invult, kenmerken van uw woning.
