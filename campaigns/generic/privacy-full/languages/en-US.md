@@ -44,7 +44,8 @@ After activation, the following data can be linked to your pseudonym:
    - *Climate module*: CO₂ concentration, temperature and relative humidity (every 10 minutes), and optionally the number of registered smartphones at home (via Bluetooth), to estimate ventilation;
    - *Boiler module*: temperatures and settings of your boiler and thermostat.
 2. **Online data sources** you authorise in the app, for example the smart meter service of an independent service provider. We explicitly do *not* receive your user name and password for that service.
-3. **Answers to questions in the app**, such as a rounded location for weather data and, if you fill them in, characteristics of your home.
+3. **The room and the own name of a measurement device**, if you choose or type them in the app, for example "Bedroom" or "Attic left". This is optional. The app sends them to our server. We also keep earlier rooms and names, with the date of the change, so that researchers know where a device was when it measured something. An own name is free text that researchers can read, so please do not type names of people, addresses or other private information. If you clear a name in the app, we still keep the earlier name; if you want that deleted too, please tell us at {{CONTACT_EMAIL}}.
+4. **Answers to questions in the app**, such as a rounded location for weather data and, if you fill them in, characteristics of your home.
 
 Data collection stops at the end date of the campaign. If you want to stop earlier, please tell us at {{CONTACT_EMAIL}}. You can also stop it yourself by switching off the devices and revoking your consent at online data sources.
 
@@ -69,7 +70,7 @@ We have a data processing agreement that complies with the GDPR with each of the
 
 *Delete this section if you do not publish data.*
 
-After the link to your pseudonym has been deleted, we may publish the other data as open data, so it can support further research. Beforehand we check that the data cannot be traced to a home or person, for example by generalising locations and home characteristics. Parties that hold their own measurements of your home (such as a smart meter data provider) could compare those with the published data. We therefore wait {{WAITING_PERIOD}} after the campaign before publishing, so you can ask those parties to delete your data.
+After the link to your pseudonym has been deleted, we may publish the other data as open data, so it can support further research. Beforehand we check that the data cannot be traced to a home or person, for example by generalising locations and home characteristics. We do not publish the names you gave to devices. Parties that hold their own measurements of your home (such as a smart meter data provider) could compare those with the published data. We therefore wait {{WAITING_PERIOD}} after the campaign before publishing, so you can ask those parties to delete your data.
 
 ## Third-party websites and systems
 

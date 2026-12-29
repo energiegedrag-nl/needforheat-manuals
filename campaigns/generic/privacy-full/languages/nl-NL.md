@@ -44,7 +44,8 @@ Na activering kunnen de volgende gegevens aan uw pseudoniem worden gekoppeld:
    - *Klimaatmodule*: CO₂-concentratie, temperatuur en relatieve luchtvochtigheid (elke 10 minuten), en optioneel het aantal aangemelde smartphones dat thuis is (via Bluetooth), om ventilatie te kunnen schatten;
    - *Ketelmodule*: temperaturen en instellingen van uw cv-ketel en thermostaat.
 2. **Online databronnen** waarvoor u in de app toestemming geeft, bijvoorbeeld de slimmemeterdienst van een Overige Diensten Aanbieder (ODA). Uw gebruikersnaam en wachtwoord van die dienst ontvangen wij nadrukkelijk níet.
-3. **Antwoorden op vragen in de app**, zoals een afgeronde locatie voor weergegevens en, als u dat invult, kenmerken van uw woning.
+3. **De kamer en de eigen naam van een meetapparaat**, als u die in de app kiest of intypt, bijvoorbeeld "Slaapkamer" of "Zolder links". Dit is niet verplicht. De app stuurt ze naar onze server. Wij bewaren ook eerdere kamers en namen, met de datum van de wijziging. Zo weten onderzoekers waar een apparaat stond toen het iets mat. Een eigen naam is vrije tekst die onderzoekers kunnen lezen: typ er daarom geen namen van personen, adressen of andere privégegevens in. Als u een naam in de app wist, blijft de eerdere naam bij ons bewaard; wilt u die ook laten verwijderen, meld dat dan via {{CONTACT_EMAIL}}.
+4. **Antwoorden op vragen in de app**, zoals een afgeronde locatie voor weergegevens en, als u dat invult, kenmerken van uw woning.
 
 Op de einddatum van de campagne stopt de dataverzameling. Wilt u eerder stoppen, meld dat dan via {{CONTACT_EMAIL}}. U kunt het verzamelen ook zelf stoppen door de meetapparaten uit te zetten en uw toestemming bij online databronnen in te trekken.
 
@@ -69,7 +70,7 @@ Met elk van deze partijen hebben wij een verwerkersovereenkomst die voldoet aan 
 
 *Schrap deze paragraaf als u geen gegevens publiceert.*
 
-Nadat de koppeling met uw pseudoniem is verwijderd, kunnen wij de overige gegevens publiceren als open data, zodat ze bijdragen aan verder onderzoek. Vooraf toetsen wij of de gegevens niet tot een woning of persoon te herleiden zijn, bijvoorbeeld door locaties en woningkenmerken te generaliseren. Partijen die zelf ook meetgegevens van uw woning hebben (zoals een ODA), zouden die met de gepubliceerde gegevens kunnen vergelijken. Daarom wachten wij na afloop van de campagne {{WAITING_PERIOD}} met publiceren, zodat u bij die partijen kunt vragen uw gegevens te verwijderen.
+Nadat de koppeling met uw pseudoniem is verwijderd, kunnen wij de overige gegevens publiceren als open data, zodat ze bijdragen aan verder onderzoek. Vooraf toetsen wij of de gegevens niet tot een woning of persoon te herleiden zijn, bijvoorbeeld door locaties en woningkenmerken te generaliseren. De eigen namen die u aan apparaten gaf, publiceren wij niet. Partijen die zelf ook meetgegevens van uw woning hebben (zoals een ODA), zouden die met de gepubliceerde gegevens kunnen vergelijken. Daarom wachten wij na afloop van de campagne {{WAITING_PERIOD}} met publiceren, zodat u bij die partijen kunt vragen uw gegevens te verwijderen.
 
 ## Websites en systemen van derden
 
